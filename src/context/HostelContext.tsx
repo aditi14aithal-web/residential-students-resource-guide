@@ -1,139 +1,159 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
-import { demoUsers, seedComplaints, seedEvents, seedLaundry, seedLeaves, seedNotices, seedPosts, weeklyMenu } from '../data/mockData'
-import { getServerState, putServerState } from '../data/api'
-import type { Complaint, EventItem, ForumPost, LaundryRequest, LeaveRequest, Notice, User } from '../types'
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { browserStorage } from '../data/browserStorage'
+import { serverStorage } from '../data/serverStorage'
+import type { Storage } from '../data/storage'
+import type { HostelData, RecordOf, Role, Section, Summary, User } from '../types'
 
-interface HostelState {
-  user: User | null
-  complaints: Complaint[]
-  leaves: LeaveRequest[]
-  laundry: LaundryRequest[]
-  notices: Notice[]
-  events: EventItem[]
-  posts: ForumPost[]
-  menu: typeof weeklyMenu
-  updateMenu: (day: string, meal: string, value: string) => void
-  login: (email: string, role: User['role']) => void
-  logout: () => void
-  addComplaint: (item: Complaint) => void
-  updateComplaint: (id: string, status: Complaint['status'], reply: string) => void
-  addLeave: (item: LeaveRequest) => void
-  updateLeave: (id: string, status: LeaveRequest['status'], remarks: string) => void
-  addLaundry: (item: LaundryRequest) => void
-  updateLaundry: (id: string, status: LaundryRequest['status']) => void
-  addNotice: (item: Notice) => void
-  deleteNotice: (id: string) => void
-  addEvent: (item: EventItem) => void
-  deleteEvent: (id: string) => void
-  addPost: (item: ForumPost) => void
-  addReply: (id: string, reply: string) => void
+const SESSION = 'bmsce-user'
+
+const EMPTY: HostelData = {
+  users: [], hostels: [], complaints: [], leaves: [], laundry: [], notices: [], events: [], posts: [], menu: [],
 }
 
-const readStored = <T,>(key: string, fallback: T): T => {
-  try {
-    const stored = localStorage.getItem(key)
-    return stored ? JSON.parse(stored) as T : fallback
-  } catch {
-    return fallback
-  }
+interface HostelState extends HostelData {
+  user: User | null
+  ready: boolean
+  kind: Storage['kind'] | null
+  summary: Summary | null
+  loadError: string
+  retry: () => void
+  login: (email: string, role: Role) => Promise<void>
+  logout: () => void
+  /** Saves one record. It gives an error when the storage refuses the change. */
+  save: <S extends Section>(section: S, record: RecordOf<S>) => Promise<void>
+  remove: (section: Section, id: string) => Promise<void>
 }
 
 const HostelContext = createContext<HostelState | null>(null)
 
+function readSession(): User | null {
+  try {
+    return JSON.parse(localStorage.getItem(SESSION) ?? 'null') as User | null
+  } catch {
+    return null
+  }
+}
+
+/** Uses the Java server when it answers. If not, the browser keeps the data. */
+async function chooseStorage(): Promise<Storage> {
+  try {
+    const response = await fetch('/api/health', { signal: AbortSignal.timeout(4000) })
+    const answer = await response.json() as { status?: string }
+    if (response.ok && answer.status === 'ok') return serverStorage
+  } catch {
+    // No server: this is normal for the online version.
+  }
+  return browserStorage
+}
+
+const newestFirst = <T extends { createdAt: string }>(items: T[]) => [...items].sort((a, b) => b.createdAt.localeCompare(a.createdAt))
+
+function sorted(data: HostelData): HostelData {
+  return {
+    ...data,
+    complaints: newestFirst(data.complaints),
+    leaves: newestFirst(data.leaves),
+    laundry: newestFirst(data.laundry),
+    notices: newestFirst(data.notices),
+    posts: newestFirst(data.posts),
+    events: [...data.events].sort((a, b) => `${a.date} ${a.time}`.localeCompare(`${b.date} ${b.time}`)),
+  }
+}
+
 export function HostelProvider({ children }: { children: ReactNode }) {
-  const [user, setUser] = useState<User | null>(() => readStored<User | null>('haven-user', null))
-  const [users, setUsers] = useState<User[]>(demoUsers)
-  const [complaints, setComplaints] = useState(() => readStored('haven-complaints', seedComplaints))
-  const [leaves, setLeaves] = useState(() => readStored('haven-leaves', seedLeaves))
-  const [laundry, setLaundry] = useState(() => readStored('haven-laundry', seedLaundry))
-  const [notices, setNotices] = useState(() => readStored('haven-notices', seedNotices))
-  const [events, setEvents] = useState(() => readStored('haven-events', seedEvents))
-  const [posts, setPosts] = useState(() => readStored('haven-posts', seedPosts))
-  const [menu, setMenu] = useState(() => readStored('haven-menu', weeklyMenu))
+  const [user, setUser] = useState<User | null>(readSession)
+  const [data, setData] = useState<HostelData>(EMPTY)
+  const [summary, setSummary] = useState<Summary | null>(null)
+  const [ready, setReady] = useState(false)
+  const [loadError, setLoadError] = useState('')
+  const [storage, setStorage] = useState<Storage | null>(null)
+  const latest = useRef(0)
 
-  useEffect(() => {
-    const fallback = {
-      users: demoUsers,
-      complaints: seedComplaints,
-      leaves: seedLeaves,
-      laundry: seedLaundry,
-      notices: seedNotices,
-      events: seedEvents,
-      posts: seedPosts,
-      menu: weeklyMenu,
-    }
-
-    void getServerState<typeof fallback>().then((saved) => {
-      if (saved) {
-        setUsers(saved.users ?? demoUsers)
-        setComplaints(saved.complaints ?? seedComplaints)
-        setLeaves(saved.leaves ?? seedLeaves)
-        setLaundry(saved.laundry ?? seedLaundry)
-        setNotices(saved.notices ?? seedNotices)
-        setEvents(saved.events ?? seedEvents)
-        setPosts(saved.posts ?? seedPosts)
-        setMenu(saved.menu ?? weeklyMenu)
-      } else {
-        void putServerState(fallback).catch((error) => console.error('Unable to seed the server database.', error))
-      }
-    }).catch((error) => console.error('Unable to load the server database.', error))
+  const logout = useCallback(() => {
+    latest.current += 1
+    setUser(null)
+    setData(EMPTY)
+    localStorage.removeItem(SESSION)
   }, [])
 
-  const persist = <T,>(key: string, value: T, setter: (value: T) => void) => {
-    setter(value)
-    localStorage.setItem(key, JSON.stringify(value))
-
-    const field = key.replace('haven-', '') as 'complaints' | 'leaves' | 'laundry' | 'notices' | 'events' | 'posts' | 'menu'
-    const state = {
-      users,
-      complaints,
-      leaves,
-      laundry,
-      notices,
-      events,
-      posts,
-      menu,
-      [field]: value,
+  const refresh = useCallback(async (from: Storage, account: User | null) => {
+    const turn = ++latest.current
+    if (!account) {
+      const totals = await from.summary()
+      if (turn === latest.current) setSummary(totals)
+      return
     }
-    void putServerState(state).catch((error) => console.error('Unable to save to the server database.', error))
-  }
+    const next = sorted(await from.load(account))
+    // An older answer must not replace a newer one.
+    if (turn === latest.current) setData(next)
+  }, [])
+
+  const start = useCallback(async () => {
+    setLoadError('')
+    try {
+      const chosen = await chooseStorage()
+      setStorage(chosen)
+      const session = readSession()
+      try {
+        await refresh(chosen, session)
+      } catch (reason) {
+        if (!session) throw reason
+        // The saved account does not exist in this storage. Go to the sign-in page.
+        logout()
+        await refresh(chosen, null)
+      }
+      setReady(true)
+    } catch (reason) {
+      setLoadError(reason instanceof Error ? reason.message : 'The data did not load.')
+    }
+  }, [refresh, logout])
+
+  useEffect(() => { void start() }, [start])
+
+  // Another person can change the data, so read it again when the user comes back to this tab.
+  useEffect(() => {
+    if (!storage) return
+    const update = () => {
+      if (document.visibilityState === 'visible') refresh(storage, user).catch(() => undefined)
+    }
+    window.addEventListener('focus', update)
+    document.addEventListener('visibilitychange', update)
+    return () => {
+      window.removeEventListener('focus', update)
+      document.removeEventListener('visibilitychange', update)
+    }
+  }, [storage, user, refresh])
 
   const value = useMemo<HostelState>(() => ({
+    ...data,
     user,
-    complaints,
-    leaves,
-    laundry,
-    notices,
-    events,
-    posts,
-    menu,
-    updateMenu: (day, meal, value) => {
-      const updated = menu.map((item) => item.day === day ? { ...item, meals: { ...item.meals, [meal]: value } } : item)
-      persist('haven-menu', updated, setMenu)
-    },
-    login: (email, role) => {
-      const account = users.find((item) => item.email === email && item.role === role)
-      if (!account) throw new Error('That demo account does not match the selected role.')
+    ready,
+    kind: storage?.kind ?? null,
+    summary,
+    loadError,
+    retry: () => { void start() },
+    login: async (email, role) => {
+      if (!storage) return
+      const account = await storage.signIn(email, role)
+      await refresh(storage, account)
+      localStorage.setItem(SESSION, JSON.stringify(account))
       setUser(account)
-      localStorage.setItem('haven-user', JSON.stringify(account))
     },
     logout: () => {
-      setUser(null)
-      localStorage.removeItem('haven-user')
+      logout()
+      if (storage) refresh(storage, null).catch(() => undefined)
     },
-    addComplaint: (item) => persist('haven-complaints', [item, ...complaints], setComplaints),
-    updateComplaint: (id, status, reply) => persist('haven-complaints', complaints.map((item) => item.id === id ? { ...item, status, reply } : item), setComplaints),
-    addLeave: (item) => persist('haven-leaves', [item, ...leaves], setLeaves),
-    updateLeave: (id, status, remarks) => persist('haven-leaves', leaves.map((item) => item.id === id ? { ...item, status, remarks } : item), setLeaves),
-    addLaundry: (item) => persist('haven-laundry', [item, ...laundry], setLaundry),
-    updateLaundry: (id, status) => persist('haven-laundry', laundry.map((item) => item.id === id ? { ...item, status } : item), setLaundry),
-    addNotice: (item) => persist('haven-notices', [item, ...notices], setNotices),
-    deleteNotice: (id) => persist('haven-notices', notices.filter((item) => item.id !== id), setNotices),
-    addEvent: (item) => persist('haven-events', [item, ...events], setEvents),
-    deleteEvent: (id) => persist('haven-events', events.filter((item) => item.id !== id), setEvents),
-    addPost: (item) => persist('haven-posts', [item, ...posts], setPosts),
-    addReply: (id, reply) => persist('haven-posts', posts.map((item) => item.id === id ? { ...item, comments: item.comments + 1, replies: [...(item.replies ?? []), reply] } : item), setPosts),
-  }), [user, users, complaints, leaves, laundry, notices, events, posts, menu])
+    save: async (section, record) => {
+      if (!storage || !user) return
+      await storage.save(user, section, record)
+      await refresh(storage, user)
+    },
+    remove: async (section, id) => {
+      if (!storage || !user) return
+      await storage.remove(user, section, id)
+      await refresh(storage, user)
+    },
+  }), [data, user, ready, storage, summary, loadError, start, refresh, logout])
 
   return <HostelContext.Provider value={value}>{children}</HostelContext.Provider>
 }
