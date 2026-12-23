@@ -1,0 +1,8002 @@
+[
+  {
+    "id": 1,
+    "studentId": 409,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-12-17",
+    "to": "2026-12-27",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 2,
+    "studentId": 234,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-09-10",
+    "to": "2026-09-18",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 3,
+    "studentId": 105,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-09-06",
+    "to": "2026-09-14",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 4,
+    "studentId": 209,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-11-30",
+    "to": "2026-12-03",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 5,
+    "studentId": 442,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-11-17",
+    "to": "2026-11-26",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 6,
+    "studentId": 463,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-09-24",
+    "to": "2026-09-26",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 7,
+    "studentId": 76,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-08-14",
+    "to": "2026-08-20",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 8,
+    "studentId": 220,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-12-27",
+    "to": "2027-01-05",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 9,
+    "studentId": 144,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-06",
+    "to": "2026-10-12",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 10,
+    "studentId": 178,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-09-12",
+    "to": "2026-09-14",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 11,
+    "studentId": 212,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-10-13",
+    "to": "2026-10-18",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 12,
+    "studentId": 50,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-10-19",
+    "to": "2026-10-29",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 13,
+    "studentId": 277,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-10-31",
+    "to": "2026-11-07",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 14,
+    "studentId": 244,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-08-20",
+    "to": "2026-08-30",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 15,
+    "studentId": 96,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-11-26",
+    "to": "2026-12-05",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 16,
+    "studentId": 365,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-10-02",
+    "to": "2026-10-08",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 17,
+    "studentId": 233,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-10-19",
+    "to": "2026-10-21",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 18,
+    "studentId": 281,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-11-13",
+    "to": "2026-11-23",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 19,
+    "studentId": 385,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-08-25",
+    "to": "2026-08-26",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 20,
+    "studentId": 269,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-21",
+    "to": "2026-11-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 21,
+    "studentId": 491,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-11-03",
+    "to": "2026-11-10",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 22,
+    "studentId": 380,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-09-18",
+    "to": "2026-09-27",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 23,
+    "studentId": 109,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-10-23",
+    "to": "2026-11-01",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 24,
+    "studentId": 314,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-25",
+    "to": "2026-12-04",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 25,
+    "studentId": 49,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-08-04",
+    "to": "2026-08-07",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 26,
+    "studentId": 390,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-08-14",
+    "to": "2026-08-19",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 27,
+    "studentId": 244,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-12-14",
+    "to": "2026-12-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 28,
+    "studentId": 152,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-12-08",
+    "to": "2026-12-12",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 29,
+    "studentId": 395,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-09-21",
+    "to": "2026-09-30",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 30,
+    "studentId": 397,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-10-04",
+    "to": "2026-10-12",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 31,
+    "studentId": 253,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-09-05",
+    "to": "2026-09-15",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 32,
+    "studentId": 262,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-10-27",
+    "to": "2026-11-04",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 33,
+    "studentId": 460,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-08-14",
+    "to": "2026-08-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 34,
+    "studentId": 125,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-15",
+    "to": "2026-12-24",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 35,
+    "studentId": 130,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-08-08",
+    "to": "2026-08-12",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 36,
+    "studentId": 367,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-10-07",
+    "to": "2026-10-09",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 37,
+    "studentId": 492,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-11-19",
+    "to": "2026-11-21",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 38,
+    "studentId": 420,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-09-22",
+    "to": "2026-09-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 39,
+    "studentId": 182,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-10-13",
+    "to": "2026-10-21",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 40,
+    "studentId": 434,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-12-25",
+    "to": "2026-12-27",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 41,
+    "studentId": 434,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-11-16",
+    "to": "2026-11-19",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 42,
+    "studentId": 145,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-10-03",
+    "to": "2026-10-04",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 43,
+    "studentId": 148,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-08-21",
+    "to": "2026-08-25",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 44,
+    "studentId": 355,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-09-21",
+    "to": "2026-09-30",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 45,
+    "studentId": 13,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-11-21",
+    "to": "2026-12-01",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 46,
+    "studentId": 493,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-10-31",
+    "to": "2026-11-03",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 47,
+    "studentId": 284,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-09-19",
+    "to": "2026-09-23",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 48,
+    "studentId": 239,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-09-19",
+    "to": "2026-09-26",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 49,
+    "studentId": 397,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-10-20",
+    "to": "2026-10-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 50,
+    "studentId": 122,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-08-23",
+    "to": "2026-08-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 51,
+    "studentId": 83,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-09-03",
+    "to": "2026-09-05",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 52,
+    "studentId": 115,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-11-28",
+    "to": "2026-11-30",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 53,
+    "studentId": 117,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-11-19",
+    "to": "2026-11-23",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 54,
+    "studentId": 447,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-08-12",
+    "to": "2026-08-21",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 55,
+    "studentId": 355,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-10-28",
+    "to": "2026-10-31",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 56,
+    "studentId": 52,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-14",
+    "to": "2026-12-15",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 57,
+    "studentId": 33,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-08-31",
+    "to": "2026-09-08",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 58,
+    "studentId": 70,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-11-16",
+    "to": "2026-11-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 59,
+    "studentId": 231,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-08-10",
+    "to": "2026-08-19",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 60,
+    "studentId": 367,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-09-17",
+    "to": "2026-09-19",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 61,
+    "studentId": 358,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-10-18",
+    "to": "2026-10-28",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 62,
+    "studentId": 395,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-08-07",
+    "to": "2026-08-15",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 63,
+    "studentId": 296,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-10-27",
+    "to": "2026-11-01",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 64,
+    "studentId": 221,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-11-22",
+    "to": "2026-12-02",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 65,
+    "studentId": 148,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-09-04",
+    "to": "2026-09-06",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 66,
+    "studentId": 354,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-12-17",
+    "to": "2026-12-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 67,
+    "studentId": 367,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-10-06",
+    "to": "2026-10-12",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 68,
+    "studentId": 362,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-11-22",
+    "to": "2026-11-30",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 69,
+    "studentId": 276,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-18",
+    "to": "2026-12-23",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 70,
+    "studentId": 439,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-09-14",
+    "to": "2026-09-21",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 71,
+    "studentId": 247,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-10-03",
+    "to": "2026-10-09",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 72,
+    "studentId": 112,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-10-03",
+    "to": "2026-10-05",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 73,
+    "studentId": 253,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-10-11",
+    "to": "2026-10-18",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 74,
+    "studentId": 478,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-11-30",
+    "to": "2026-12-05",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 75,
+    "studentId": 128,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-08-26",
+    "to": "2026-08-31",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 76,
+    "studentId": 486,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-11-28",
+    "to": "2026-12-03",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 77,
+    "studentId": 487,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-11-14",
+    "to": "2026-11-20",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 78,
+    "studentId": 294,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-09-06",
+    "to": "2026-09-14",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 79,
+    "studentId": 131,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-08-13",
+    "to": "2026-08-19",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 80,
+    "studentId": 107,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-09-01",
+    "to": "2026-09-02",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 81,
+    "studentId": 301,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-10-16",
+    "to": "2026-10-21",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 82,
+    "studentId": 52,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-16",
+    "to": "2026-11-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 83,
+    "studentId": 397,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-11-19",
+    "to": "2026-11-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 84,
+    "studentId": 305,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-11-05",
+    "to": "2026-11-11",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 85,
+    "studentId": 212,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-04",
+    "to": "2026-10-10",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 86,
+    "studentId": 364,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-12-22",
+    "to": "2026-12-24",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 87,
+    "studentId": 337,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-12-16",
+    "to": "2026-12-17",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 88,
+    "studentId": 53,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-09-16",
+    "to": "2026-09-19",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 89,
+    "studentId": 162,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-11-04",
+    "to": "2026-11-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 90,
+    "studentId": 414,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-12-13",
+    "to": "2026-12-22",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 91,
+    "studentId": 186,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-11-08",
+    "to": "2026-11-13",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 92,
+    "studentId": 240,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-12-20",
+    "to": "2026-12-29",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 93,
+    "studentId": 44,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-10-15",
+    "to": "2026-10-23",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 94,
+    "studentId": 157,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-10-26",
+    "to": "2026-11-01",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 95,
+    "studentId": 96,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-09-20",
+    "to": "2026-09-25",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 96,
+    "studentId": 339,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-08-12",
+    "to": "2026-08-16",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 97,
+    "studentId": 352,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-11-14",
+    "to": "2026-11-24",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 98,
+    "studentId": 268,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-12-25",
+    "to": "2026-12-31",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 99,
+    "studentId": 381,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-11-01",
+    "to": "2026-11-03",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 100,
+    "studentId": 333,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-11-14",
+    "to": "2026-11-15",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 101,
+    "studentId": 205,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-09-13",
+    "to": "2026-09-20",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 102,
+    "studentId": 276,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-09-17",
+    "to": "2026-09-18",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 103,
+    "studentId": 86,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-12-05",
+    "to": "2026-12-09",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 104,
+    "studentId": 336,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-08-10",
+    "to": "2026-08-11",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 105,
+    "studentId": 27,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-09-08",
+    "to": "2026-09-10",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 106,
+    "studentId": 143,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-11-26",
+    "to": "2026-11-30",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 107,
+    "studentId": 498,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-12-01",
+    "to": "2026-12-03",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 108,
+    "studentId": 66,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-10-14",
+    "to": "2026-10-21",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 109,
+    "studentId": 325,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-11-08",
+    "to": "2026-11-15",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 110,
+    "studentId": 467,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-12-19",
+    "to": "2026-12-22",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 111,
+    "studentId": 75,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-10-15",
+    "to": "2026-10-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 112,
+    "studentId": 351,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-08-12",
+    "to": "2026-08-13",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 113,
+    "studentId": 93,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-09-05",
+    "to": "2026-09-12",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 114,
+    "studentId": 473,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-09-09",
+    "to": "2026-09-11",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 115,
+    "studentId": 348,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-10-09",
+    "to": "2026-10-16",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 116,
+    "studentId": 249,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-09-07",
+    "to": "2026-09-11",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 117,
+    "studentId": 124,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-11-02",
+    "to": "2026-11-12",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 118,
+    "studentId": 263,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-11-11",
+    "to": "2026-11-19",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 119,
+    "studentId": 356,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-09-25",
+    "to": "2026-09-28",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 120,
+    "studentId": 423,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-10-09",
+    "to": "2026-10-18",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 121,
+    "studentId": 85,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-10-09",
+    "to": "2026-10-18",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 122,
+    "studentId": 141,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-12-29",
+    "to": "2026-12-30",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 123,
+    "studentId": 101,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-08-07",
+    "to": "2026-08-09",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 124,
+    "studentId": 412,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-09-28",
+    "to": "2026-09-30",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 125,
+    "studentId": 6,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-12-11",
+    "to": "2026-12-12",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 126,
+    "studentId": 325,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-09-18",
+    "to": "2026-09-20",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 127,
+    "studentId": 42,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-12-20",
+    "to": "2026-12-27",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 128,
+    "studentId": 102,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-17",
+    "to": "2026-12-27",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 129,
+    "studentId": 266,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-15",
+    "to": "2026-10-18",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 130,
+    "studentId": 476,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-08-30",
+    "to": "2026-09-02",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 131,
+    "studentId": 486,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-11-16",
+    "to": "2026-11-17",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 132,
+    "studentId": 415,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-08-08",
+    "to": "2026-08-15",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 133,
+    "studentId": 320,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-11-06",
+    "to": "2026-11-13",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 134,
+    "studentId": 142,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-09-26",
+    "to": "2026-10-05",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 135,
+    "studentId": 483,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-10-21",
+    "to": "2026-10-23",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 136,
+    "studentId": 406,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-11-30",
+    "to": "2026-12-10",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 137,
+    "studentId": 78,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-08-10",
+    "to": "2026-08-14",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 138,
+    "studentId": 124,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-10-14",
+    "to": "2026-10-16",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 139,
+    "studentId": 359,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-12-10",
+    "to": "2026-12-13",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 140,
+    "studentId": 315,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-11-28",
+    "to": "2026-12-05",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 141,
+    "studentId": 333,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-30",
+    "to": "2026-11-01",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 142,
+    "studentId": 13,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-09-03",
+    "to": "2026-09-04",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 143,
+    "studentId": 378,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-09-06",
+    "to": "2026-09-10",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 144,
+    "studentId": 6,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-05",
+    "to": "2026-12-09",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 145,
+    "studentId": 186,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-11-23",
+    "to": "2026-11-28",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 146,
+    "studentId": 170,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-11-28",
+    "to": "2026-12-08",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 147,
+    "studentId": 464,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-09-06",
+    "to": "2026-09-15",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 148,
+    "studentId": 497,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-11-03",
+    "to": "2026-11-12",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 149,
+    "studentId": 408,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-11-08",
+    "to": "2026-11-13",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 150,
+    "studentId": 344,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-09-04",
+    "to": "2026-09-05",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 151,
+    "studentId": 395,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-21",
+    "to": "2026-10-31",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 152,
+    "studentId": 129,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-11-21",
+    "to": "2026-11-25",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 153,
+    "studentId": 138,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-12-04",
+    "to": "2026-12-12",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 154,
+    "studentId": 474,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-09-12",
+    "to": "2026-09-13",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 155,
+    "studentId": 301,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-08-18",
+    "to": "2026-08-27",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 156,
+    "studentId": 204,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-12-06",
+    "to": "2026-12-09",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 157,
+    "studentId": 243,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-09-13",
+    "to": "2026-09-21",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 158,
+    "studentId": 109,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-12-21",
+    "to": "2026-12-29",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 159,
+    "studentId": 13,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-11-01",
+    "to": "2026-11-04",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 160,
+    "studentId": 465,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-10-19",
+    "to": "2026-10-22",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 161,
+    "studentId": 187,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-12-01",
+    "to": "2026-12-05",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 162,
+    "studentId": 194,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-12-05",
+    "to": "2026-12-09",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 163,
+    "studentId": 293,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-12-04",
+    "to": "2026-12-08",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 164,
+    "studentId": 123,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-10-06",
+    "to": "2026-10-13",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 165,
+    "studentId": 255,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-08-11",
+    "to": "2026-08-21",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 166,
+    "studentId": 454,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-10-27",
+    "to": "2026-11-02",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 167,
+    "studentId": 256,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-12-06",
+    "to": "2026-12-15",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 168,
+    "studentId": 375,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-10-19",
+    "to": "2026-10-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 169,
+    "studentId": 233,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-08-10",
+    "to": "2026-08-12",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 170,
+    "studentId": 285,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-30",
+    "to": "2026-11-03",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 171,
+    "studentId": 6,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-10-10",
+    "to": "2026-10-14",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 172,
+    "studentId": 367,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-10-01",
+    "to": "2026-10-10",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 173,
+    "studentId": 340,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-10-30",
+    "to": "2026-11-09",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 174,
+    "studentId": 175,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-11-28",
+    "to": "2026-12-01",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 175,
+    "studentId": 111,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-09-10",
+    "to": "2026-09-14",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 176,
+    "studentId": 315,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-12-07",
+    "to": "2026-12-08",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 177,
+    "studentId": 45,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-09-04",
+    "to": "2026-09-14",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 178,
+    "studentId": 436,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-11-06",
+    "to": "2026-11-09",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 179,
+    "studentId": 450,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-09-03",
+    "to": "2026-09-12",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 180,
+    "studentId": 386,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-12-14",
+    "to": "2026-12-17",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 181,
+    "studentId": 98,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-10-03",
+    "to": "2026-10-12",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 182,
+    "studentId": 320,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-11-26",
+    "to": "2026-12-05",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 183,
+    "studentId": 432,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-18",
+    "to": "2026-10-28",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 184,
+    "studentId": 418,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-09-19",
+    "to": "2026-09-21",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 185,
+    "studentId": 464,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-16",
+    "to": "2026-11-22",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 186,
+    "studentId": 367,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-12-08",
+    "to": "2026-12-09",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 187,
+    "studentId": 127,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-12-07",
+    "to": "2026-12-10",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 188,
+    "studentId": 335,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-11-08",
+    "to": "2026-11-09",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 189,
+    "studentId": 83,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-11-01",
+    "to": "2026-11-09",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 190,
+    "studentId": 464,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-09-26",
+    "to": "2026-09-29",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 191,
+    "studentId": 483,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-10-21",
+    "to": "2026-10-30",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 192,
+    "studentId": 414,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-09-19",
+    "to": "2026-09-22",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 193,
+    "studentId": 106,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-09-12",
+    "to": "2026-09-22",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 194,
+    "studentId": 189,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-09-24",
+    "to": "2026-09-25",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 195,
+    "studentId": 14,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-11-27",
+    "to": "2026-12-04",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 196,
+    "studentId": 451,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-08-20",
+    "to": "2026-08-30",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 197,
+    "studentId": 242,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-11-01",
+    "to": "2026-11-07",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 198,
+    "studentId": 279,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-09-28",
+    "to": "2026-10-07",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 199,
+    "studentId": 448,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-09-07",
+    "to": "2026-09-10",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 200,
+    "studentId": 11,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-08-19",
+    "to": "2026-08-27",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 201,
+    "studentId": 120,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-10-30",
+    "to": "2026-11-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 202,
+    "studentId": 476,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-09-03",
+    "to": "2026-09-10",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 203,
+    "studentId": 286,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-11-25",
+    "to": "2026-11-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 204,
+    "studentId": 51,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-11-30",
+    "to": "2026-12-04",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 205,
+    "studentId": 413,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 206,
+    "studentId": 274,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-10-23",
+    "to": "2026-11-02",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 207,
+    "studentId": 193,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-12-28",
+    "to": "2026-12-31",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 208,
+    "studentId": 102,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-10-07",
+    "to": "2026-10-08",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 209,
+    "studentId": 72,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-11",
+    "to": "2026-12-17",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 210,
+    "studentId": 113,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-09-28",
+    "to": "2026-09-30",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 211,
+    "studentId": 403,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-12-22",
+    "to": "2026-12-28",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 212,
+    "studentId": 385,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-09-13",
+    "to": "2026-09-17",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 213,
+    "studentId": 315,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-09-11",
+    "to": "2026-09-18",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 214,
+    "studentId": 207,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-12-20",
+    "to": "2026-12-29",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 215,
+    "studentId": 396,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-10-09",
+    "to": "2026-10-18",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 216,
+    "studentId": 57,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-10-04",
+    "to": "2026-10-07",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 217,
+    "studentId": 384,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-12-28",
+    "to": "2027-01-01",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 218,
+    "studentId": 479,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-09-19",
+    "to": "2026-09-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 219,
+    "studentId": 335,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-08-21",
+    "to": "2026-08-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 220,
+    "studentId": 385,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-12-21",
+    "to": "2026-12-27",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 221,
+    "studentId": 500,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-08-01",
+    "to": "2026-08-05",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 222,
+    "studentId": 72,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-08-17",
+    "to": "2026-08-22",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 223,
+    "studentId": 176,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-29",
+    "to": "2026-12-04",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 224,
+    "studentId": 68,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-10-05",
+    "to": "2026-10-11",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 225,
+    "studentId": 115,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-10-28",
+    "to": "2026-11-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 226,
+    "studentId": 459,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-09-16",
+    "to": "2026-09-25",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 227,
+    "studentId": 484,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-10-26",
+    "to": "2026-10-30",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 228,
+    "studentId": 373,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-09-14",
+    "to": "2026-09-18",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 229,
+    "studentId": 43,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-11-03",
+    "to": "2026-11-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 230,
+    "studentId": 160,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-12-18",
+    "to": "2026-12-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 231,
+    "studentId": 200,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-12-18",
+    "to": "2026-12-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 232,
+    "studentId": 253,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-09-22",
+    "to": "2026-09-23",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 233,
+    "studentId": 376,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-09-11",
+    "to": "2026-09-20",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 234,
+    "studentId": 36,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-08-06",
+    "to": "2026-08-11",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 235,
+    "studentId": 73,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-08-18",
+    "to": "2026-08-23",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 236,
+    "studentId": 437,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-12-06",
+    "to": "2026-12-13",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 237,
+    "studentId": 14,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-11-20",
+    "to": "2026-11-24",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 238,
+    "studentId": 403,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-12-22",
+    "to": "2026-12-30",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 239,
+    "studentId": 262,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-10-04",
+    "to": "2026-10-09",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 240,
+    "studentId": 459,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-12-18",
+    "to": "2026-12-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 241,
+    "studentId": 223,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-11-16",
+    "to": "2026-11-21",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 242,
+    "studentId": 332,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-09-04",
+    "to": "2026-09-12",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 243,
+    "studentId": 11,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-11-01",
+    "to": "2026-11-07",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 244,
+    "studentId": 68,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-11-03",
+    "to": "2026-11-06",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 245,
+    "studentId": 179,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-11-29",
+    "to": "2026-12-09",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 246,
+    "studentId": 132,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-12-14",
+    "to": "2026-12-18",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 247,
+    "studentId": 331,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-01",
+    "to": "2026-10-10",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 248,
+    "studentId": 191,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-10-30",
+    "to": "2026-11-05",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 249,
+    "studentId": 164,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-12-19",
+    "to": "2026-12-25",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 250,
+    "studentId": 107,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-10-18",
+    "to": "2026-10-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 251,
+    "studentId": 252,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-08-11",
+    "to": "2026-08-12",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 252,
+    "studentId": 286,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-12-17",
+    "to": "2026-12-22",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 253,
+    "studentId": 318,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-10-11",
+    "to": "2026-10-20",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 254,
+    "studentId": 58,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-11-01",
+    "to": "2026-11-08",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 255,
+    "studentId": 121,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-09-15",
+    "to": "2026-09-24",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 256,
+    "studentId": 186,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-08-26",
+    "to": "2026-08-27",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 257,
+    "studentId": 377,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-08-30",
+    "to": "2026-09-02",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 258,
+    "studentId": 204,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-09-12",
+    "to": "2026-09-19",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 259,
+    "studentId": 388,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-09-03",
+    "to": "2026-09-10",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 260,
+    "studentId": 493,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-08-14",
+    "to": "2026-08-16",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 261,
+    "studentId": 226,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-10-17",
+    "to": "2026-10-27",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 262,
+    "studentId": 275,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-12-09",
+    "to": "2026-12-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 263,
+    "studentId": 421,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-11-07",
+    "to": "2026-11-14",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 264,
+    "studentId": 103,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-11-04",
+    "to": "2026-11-11",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 265,
+    "studentId": 351,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-08-23",
+    "to": "2026-08-29",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 266,
+    "studentId": 78,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-09-28",
+    "to": "2026-10-03",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 267,
+    "studentId": 26,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-10-19",
+    "to": "2026-10-21",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 268,
+    "studentId": 98,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-09-24",
+    "to": "2026-09-25",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 269,
+    "studentId": 362,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-12-27",
+    "to": "2026-12-29",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 270,
+    "studentId": 183,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-09-09",
+    "to": "2026-09-18",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 271,
+    "studentId": 138,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-10-13",
+    "to": "2026-10-15",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 272,
+    "studentId": 208,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-09-28",
+    "to": "2026-09-30",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 273,
+    "studentId": 211,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-08-31",
+    "to": "2026-09-01",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 274,
+    "studentId": 153,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-10-06",
+    "to": "2026-10-15",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 275,
+    "studentId": 334,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-10-29",
+    "to": "2026-11-05",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 276,
+    "studentId": 17,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-08-31",
+    "to": "2026-09-04",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 277,
+    "studentId": 296,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-12-07",
+    "to": "2026-12-08",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 278,
+    "studentId": 309,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-12-09",
+    "to": "2026-12-14",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 279,
+    "studentId": 100,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-12-06",
+    "to": "2026-12-10",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 280,
+    "studentId": 167,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-09-21",
+    "to": "2026-09-29",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 281,
+    "studentId": 388,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-11-28",
+    "to": "2026-12-01",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 282,
+    "studentId": 24,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-12-26",
+    "to": "2026-12-27",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 283,
+    "studentId": 250,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-08-11",
+    "to": "2026-08-17",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 284,
+    "studentId": 488,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-11-18",
+    "to": "2026-11-28",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 285,
+    "studentId": 490,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-10-01",
+    "to": "2026-10-02",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 286,
+    "studentId": 444,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-10-31",
+    "to": "2026-11-03",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 287,
+    "studentId": 350,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-10-05",
+    "to": "2026-10-10",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 288,
+    "studentId": 254,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-08-10",
+    "to": "2026-08-15",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 289,
+    "studentId": 176,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-10-04",
+    "to": "2026-10-12",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 290,
+    "studentId": 95,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-11-07",
+    "to": "2026-11-09",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 291,
+    "studentId": 420,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-09-01",
+    "to": "2026-09-04",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 292,
+    "studentId": 260,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-08-28",
+    "to": "2026-09-04",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 293,
+    "studentId": 249,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-12-30",
+    "to": "2027-01-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 294,
+    "studentId": 309,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-11-01",
+    "to": "2026-11-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 295,
+    "studentId": 473,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-09-17",
+    "to": "2026-09-27",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 296,
+    "studentId": 209,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-12-26",
+    "to": "2026-12-31",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 297,
+    "studentId": 381,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-09-14",
+    "to": "2026-09-22",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 298,
+    "studentId": 237,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-08-21",
+    "to": "2026-08-29",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 299,
+    "studentId": 37,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-12-03",
+    "to": "2026-12-05",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 300,
+    "studentId": 285,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-12-27",
+    "to": "2027-01-06",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 301,
+    "studentId": 493,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-12-21",
+    "to": "2026-12-26",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 302,
+    "studentId": 6,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-09-07",
+    "to": "2026-09-13",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 303,
+    "studentId": 352,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-10-03",
+    "to": "2026-10-06",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 304,
+    "studentId": 98,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-04",
+    "to": "2026-10-11",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 305,
+    "studentId": 271,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-08-11",
+    "to": "2026-08-15",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 306,
+    "studentId": 148,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-08-03",
+    "to": "2026-08-11",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 307,
+    "studentId": 342,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-11-06",
+    "to": "2026-11-07",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 308,
+    "studentId": 6,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-12-25",
+    "to": "2026-12-26",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 309,
+    "studentId": 57,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-10-29",
+    "to": "2026-11-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 310,
+    "studentId": 227,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-11-28",
+    "to": "2026-11-29",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 311,
+    "studentId": 72,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-16",
+    "to": "2026-12-26",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 312,
+    "studentId": 333,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-25",
+    "to": "2026-10-30",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 313,
+    "studentId": 382,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-08-07",
+    "to": "2026-08-13",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 314,
+    "studentId": 230,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-10-02",
+    "to": "2026-10-10",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 315,
+    "studentId": 23,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-10-01",
+    "to": "2026-10-08",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 316,
+    "studentId": 277,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-08-16",
+    "to": "2026-08-18",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 317,
+    "studentId": 325,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-08-22",
+    "to": "2026-08-23",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 318,
+    "studentId": 85,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-10-22",
+    "to": "2026-10-30",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 319,
+    "studentId": 35,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-11-01",
+    "to": "2026-11-07",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 320,
+    "studentId": 303,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-11-12",
+    "to": "2026-11-16",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 321,
+    "studentId": 319,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-09-25",
+    "to": "2026-09-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 322,
+    "studentId": 129,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-11-17",
+    "to": "2026-11-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 323,
+    "studentId": 139,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-08-02",
+    "to": "2026-08-08",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 324,
+    "studentId": 35,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-12-22",
+    "to": "2026-12-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 325,
+    "studentId": 474,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-11-28",
+    "to": "2026-12-05",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 326,
+    "studentId": 64,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-10-15",
+    "to": "2026-10-23",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 327,
+    "studentId": 475,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-12-04",
+    "to": "2026-12-07",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 328,
+    "studentId": 58,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-09-21",
+    "to": "2026-09-24",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 329,
+    "studentId": 202,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-10-08",
+    "to": "2026-10-17",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 330,
+    "studentId": 103,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-09-22",
+    "to": "2026-09-26",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 331,
+    "studentId": 221,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-12-09",
+    "to": "2026-12-15",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 332,
+    "studentId": 372,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-10-21",
+    "to": "2026-10-30",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 333,
+    "studentId": 48,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-14",
+    "to": "2026-10-21",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 334,
+    "studentId": 386,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-08-14",
+    "to": "2026-08-16",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 335,
+    "studentId": 130,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-10-01",
+    "to": "2026-10-06",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 336,
+    "studentId": 45,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-12-25",
+    "to": "2027-01-04",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 337,
+    "studentId": 42,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-12-08",
+    "to": "2026-12-12",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 338,
+    "studentId": 169,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-12-25",
+    "to": "2027-01-01",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 339,
+    "studentId": 309,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-09-29",
+    "to": "2026-10-07",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 340,
+    "studentId": 220,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-08-03",
+    "to": "2026-08-05",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 341,
+    "studentId": 294,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-12-05",
+    "to": "2026-12-12",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 342,
+    "studentId": 427,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-09-25",
+    "to": "2026-10-01",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 343,
+    "studentId": 478,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-12-16",
+    "to": "2026-12-23",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 344,
+    "studentId": 162,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-09-30",
+    "to": "2026-10-02",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 345,
+    "studentId": 479,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-09-14",
+    "to": "2026-09-24",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 346,
+    "studentId": 120,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-10-06",
+    "to": "2026-10-11",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 347,
+    "studentId": 64,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-10-15",
+    "to": "2026-10-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 348,
+    "studentId": 348,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-10-31",
+    "to": "2026-11-07",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 349,
+    "studentId": 127,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-09-29",
+    "to": "2026-09-30",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 350,
+    "studentId": 192,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-12-20",
+    "to": "2026-12-30",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 351,
+    "studentId": 39,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-12-23",
+    "to": "2027-01-02",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 352,
+    "studentId": 271,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-12-02",
+    "to": "2026-12-09",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 353,
+    "studentId": 48,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-12-07",
+    "to": "2026-12-14",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 354,
+    "studentId": 229,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-08-21",
+    "to": "2026-08-25",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 355,
+    "studentId": 129,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-12-26",
+    "to": "2026-12-30",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 356,
+    "studentId": 83,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-12-10",
+    "to": "2026-12-11",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 357,
+    "studentId": 18,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-09-20",
+    "to": "2026-09-24",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 358,
+    "studentId": 328,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-08-08",
+    "to": "2026-08-10",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 359,
+    "studentId": 300,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-08-30",
+    "to": "2026-09-08",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 360,
+    "studentId": 252,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-08-10",
+    "to": "2026-08-13",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 361,
+    "studentId": 438,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-08-02",
+    "to": "2026-08-09",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 362,
+    "studentId": 489,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-11-03",
+    "to": "2026-11-10",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 363,
+    "studentId": 153,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-09-26",
+    "to": "2026-09-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 364,
+    "studentId": 304,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-11-18",
+    "to": "2026-11-27",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 365,
+    "studentId": 325,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-08-22",
+    "to": "2026-08-27",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 366,
+    "studentId": 78,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-09-07",
+    "to": "2026-09-09",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 367,
+    "studentId": 277,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-11-20",
+    "to": "2026-11-26",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 368,
+    "studentId": 418,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-09-02",
+    "to": "2026-09-06",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 369,
+    "studentId": 46,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-12-25",
+    "to": "2027-01-03",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 370,
+    "studentId": 55,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-12-12",
+    "to": "2026-12-17",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 371,
+    "studentId": 156,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-11-03",
+    "to": "2026-11-07",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 372,
+    "studentId": 366,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-08-12",
+    "to": "2026-08-17",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 373,
+    "studentId": 112,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-10-30",
+    "to": "2026-11-02",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 374,
+    "studentId": 333,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-12-07",
+    "to": "2026-12-09",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 375,
+    "studentId": 331,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-09-25",
+    "to": "2026-09-27",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 376,
+    "studentId": 96,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-10-01",
+    "to": "2026-10-02",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 377,
+    "studentId": 163,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-09-11",
+    "to": "2026-09-16",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 378,
+    "studentId": 489,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-10-12",
+    "to": "2026-10-18",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 379,
+    "studentId": 83,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-09-11",
+    "to": "2026-09-17",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 380,
+    "studentId": 385,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-10-17",
+    "to": "2026-10-21",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 381,
+    "studentId": 93,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-05",
+    "to": "2026-12-11",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 382,
+    "studentId": 284,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-09-20",
+    "to": "2026-09-30",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 383,
+    "studentId": 402,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-12-07",
+    "to": "2026-12-17",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 384,
+    "studentId": 456,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-14",
+    "to": "2026-11-18",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 385,
+    "studentId": 44,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-09-12",
+    "to": "2026-09-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 386,
+    "studentId": 47,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-12-28",
+    "to": "2027-01-04",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 387,
+    "studentId": 119,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-12-13",
+    "to": "2026-12-17",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 388,
+    "studentId": 86,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-10-01",
+    "to": "2026-10-11",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 389,
+    "studentId": 276,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-24",
+    "to": "2026-12-04",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 390,
+    "studentId": 455,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-11-26",
+    "to": "2026-12-01",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 391,
+    "studentId": 166,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-10-20",
+    "to": "2026-10-30",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 392,
+    "studentId": 244,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-10-23",
+    "to": "2026-10-26",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 393,
+    "studentId": 38,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-10-06",
+    "to": "2026-10-12",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 394,
+    "studentId": 388,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-08-15",
+    "to": "2026-08-23",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 395,
+    "studentId": 263,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-08-17",
+    "to": "2026-08-22",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 396,
+    "studentId": 488,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-12-01",
+    "to": "2026-12-06",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 397,
+    "studentId": 356,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-12-06",
+    "to": "2026-12-10",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 398,
+    "studentId": 160,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-12-24",
+    "to": "2026-12-27",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 399,
+    "studentId": 380,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-08-06",
+    "to": "2026-08-15",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 400,
+    "studentId": 285,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-11-23",
+    "to": "2026-11-26",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 401,
+    "studentId": 229,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-28",
+    "to": "2027-01-03",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 402,
+    "studentId": 66,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-12-23",
+    "to": "2026-12-29",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 403,
+    "studentId": 431,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-10-11",
+    "to": "2026-10-16",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 404,
+    "studentId": 459,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-09-20",
+    "to": "2026-09-26",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 405,
+    "studentId": 402,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-10-08",
+    "to": "2026-10-09",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 406,
+    "studentId": 122,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-09-09",
+    "to": "2026-09-12",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 407,
+    "studentId": 193,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-12-10",
+    "to": "2026-12-16",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 408,
+    "studentId": 212,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-11-25",
+    "to": "2026-12-05",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 409,
+    "studentId": 160,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-11-06",
+    "to": "2026-11-16",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 410,
+    "studentId": 236,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-09-17",
+    "to": "2026-09-19",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 411,
+    "studentId": 73,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-10-01",
+    "to": "2026-10-06",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 412,
+    "studentId": 392,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-12-15",
+    "to": "2026-12-21",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 413,
+    "studentId": 106,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-09-14",
+    "to": "2026-09-22",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 414,
+    "studentId": 385,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-10-16",
+    "to": "2026-10-18",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 415,
+    "studentId": 108,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-10-27",
+    "to": "2026-11-06",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 416,
+    "studentId": 15,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-12-07",
+    "to": "2026-12-13",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 417,
+    "studentId": 223,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-09-27",
+    "to": "2026-09-28",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 418,
+    "studentId": 363,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-10-11",
+    "to": "2026-10-19",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 419,
+    "studentId": 127,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-09-24",
+    "to": "2026-09-27",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 420,
+    "studentId": 107,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-12-20",
+    "to": "2026-12-29",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 421,
+    "studentId": 424,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-11-06",
+    "to": "2026-11-08",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 422,
+    "studentId": 17,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-08-23",
+    "to": "2026-08-25",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 423,
+    "studentId": 143,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-11-02",
+    "to": "2026-11-04",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 424,
+    "studentId": 39,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-07",
+    "to": "2026-12-17",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 425,
+    "studentId": 203,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-09-25",
+    "to": "2026-09-30",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 426,
+    "studentId": 404,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-11-17",
+    "to": "2026-11-27",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 427,
+    "studentId": 430,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-12-14",
+    "to": "2026-12-15",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 428,
+    "studentId": 82,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-08-26",
+    "to": "2026-09-03",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 429,
+    "studentId": 478,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-11-13",
+    "to": "2026-11-15",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 430,
+    "studentId": 252,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-10-16",
+    "to": "2026-10-24",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 431,
+    "studentId": 41,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-09-03",
+    "to": "2026-09-12",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 432,
+    "studentId": 127,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-08-09",
+    "to": "2026-08-17",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 433,
+    "studentId": 215,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-11-02",
+    "to": "2026-11-06",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 434,
+    "studentId": 352,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-11-18",
+    "to": "2026-11-26",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 435,
+    "studentId": 250,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-20",
+    "to": "2026-12-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 436,
+    "studentId": 71,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-11-13",
+    "to": "2026-11-20",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 437,
+    "studentId": 40,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-10-19",
+    "to": "2026-10-28",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 438,
+    "studentId": 411,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-08-01",
+    "to": "2026-08-04",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 439,
+    "studentId": 330,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-21",
+    "to": "2026-10-23",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 440,
+    "studentId": 352,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-16",
+    "to": "2026-12-23",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 441,
+    "studentId": 350,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-10-12",
+    "to": "2026-10-21",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 442,
+    "studentId": 5,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-10-08",
+    "to": "2026-10-14",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 443,
+    "studentId": 413,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-08-01",
+    "to": "2026-08-05",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 444,
+    "studentId": 47,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-08-22",
+    "to": "2026-08-29",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 445,
+    "studentId": 327,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-10-12",
+    "to": "2026-10-16",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 446,
+    "studentId": 10,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-10-11",
+    "to": "2026-10-14",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 447,
+    "studentId": 441,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-12-19",
+    "to": "2026-12-20",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 448,
+    "studentId": 236,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-12-10",
+    "to": "2026-12-16",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 449,
+    "studentId": 106,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-11-03",
+    "to": "2026-11-07",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 450,
+    "studentId": 6,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-12-25",
+    "to": "2026-12-28",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 451,
+    "studentId": 115,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-10-29",
+    "to": "2026-11-08",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 452,
+    "studentId": 310,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-12-12",
+    "to": "2026-12-18",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 453,
+    "studentId": 438,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-12-29",
+    "to": "2027-01-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 454,
+    "studentId": 86,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-09-01",
+    "to": "2026-09-06",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 455,
+    "studentId": 1,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-09-20",
+    "to": "2026-09-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 456,
+    "studentId": 212,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-11-24",
+    "to": "2026-11-30",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 457,
+    "studentId": 361,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-08-06",
+    "to": "2026-08-15",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 458,
+    "studentId": 131,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-09-15",
+    "to": "2026-09-25",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 459,
+    "studentId": 347,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-12-24",
+    "to": "2027-01-03",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 460,
+    "studentId": 216,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-12-02",
+    "to": "2026-12-05",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 461,
+    "studentId": 157,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-10-20",
+    "to": "2026-10-23",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 462,
+    "studentId": 413,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-09-09",
+    "to": "2026-09-16",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 463,
+    "studentId": 491,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-08-07",
+    "to": "2026-08-17",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 464,
+    "studentId": 310,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-12-18",
+    "to": "2026-12-22",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 465,
+    "studentId": 248,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-10-18",
+    "to": "2026-10-23",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 466,
+    "studentId": 333,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-12-13",
+    "to": "2026-12-20",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 467,
+    "studentId": 468,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-09-12",
+    "to": "2026-09-17",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 468,
+    "studentId": 417,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-10-05",
+    "to": "2026-10-15",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 469,
+    "studentId": 74,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-08-27",
+    "to": "2026-08-28",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 470,
+    "studentId": 366,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-12-12",
+    "to": "2026-12-21",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 471,
+    "studentId": 370,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-12-11",
+    "to": "2026-12-17",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 472,
+    "studentId": 351,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-11-09",
+    "to": "2026-11-15",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 473,
+    "studentId": 349,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-08-11",
+    "to": "2026-08-17",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 474,
+    "studentId": 446,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-08-03",
+    "to": "2026-08-07",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 475,
+    "studentId": 487,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-12-20",
+    "to": "2026-12-24",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 476,
+    "studentId": 494,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-12-21",
+    "to": "2026-12-24",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 477,
+    "studentId": 303,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-09-17",
+    "to": "2026-09-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 478,
+    "studentId": 241,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-11-24",
+    "to": "2026-11-30",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 479,
+    "studentId": 252,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-12-13",
+    "to": "2026-12-14",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 480,
+    "studentId": 445,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-12-19",
+    "to": "2026-12-21",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 481,
+    "studentId": 111,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-12-13",
+    "to": "2026-12-18",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 482,
+    "studentId": 471,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-12-05",
+    "to": "2026-12-12",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 483,
+    "studentId": 235,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-08-27",
+    "to": "2026-09-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 484,
+    "studentId": 38,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-09-07",
+    "to": "2026-09-10",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 485,
+    "studentId": 6,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-02",
+    "to": "2026-12-04",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 486,
+    "studentId": 424,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-09-03",
+    "to": "2026-09-09",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 487,
+    "studentId": 266,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-12-05",
+    "to": "2026-12-07",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 488,
+    "studentId": 357,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-10-23",
+    "to": "2026-10-31",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 489,
+    "studentId": 72,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-12-09",
+    "to": "2026-12-19",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 490,
+    "studentId": 281,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-11-28",
+    "to": "2026-12-05",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 491,
+    "studentId": 299,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-10-05",
+    "to": "2026-10-07",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 492,
+    "studentId": 185,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-16",
+    "to": "2026-11-26",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 493,
+    "studentId": 112,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-11-20",
+    "to": "2026-11-21",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 494,
+    "studentId": 175,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-10-15",
+    "to": "2026-10-22",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 495,
+    "studentId": 443,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-11-13",
+    "to": "2026-11-21",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 496,
+    "studentId": 447,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-10-24",
+    "to": "2026-10-27",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 497,
+    "studentId": 413,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-12-22",
+    "to": "2026-12-29",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 498,
+    "studentId": 86,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-09-05",
+    "to": "2026-09-09",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 499,
+    "studentId": 338,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-12-19",
+    "to": "2026-12-28",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 500,
+    "studentId": 333,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-10-01",
+    "to": "2026-10-02",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 501,
+    "studentId": 18,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-08-08",
+    "to": "2026-08-11",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 502,
+    "studentId": 206,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-04",
+    "to": "2026-11-10",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 503,
+    "studentId": 429,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-11-05",
+    "to": "2026-11-13",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 504,
+    "studentId": 22,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-08-03",
+    "to": "2026-08-05",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 505,
+    "studentId": 487,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-09-24",
+    "to": "2026-09-26",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 506,
+    "studentId": 215,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-08-12",
+    "to": "2026-08-19",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 507,
+    "studentId": 493,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-12-02",
+    "to": "2026-12-10",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 508,
+    "studentId": 259,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-12-03",
+    "to": "2026-12-10",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 509,
+    "studentId": 7,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-11-20",
+    "to": "2026-11-23",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 510,
+    "studentId": 215,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-12-29",
+    "to": "2026-12-31",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 511,
+    "studentId": 201,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-09-02",
+    "to": "2026-09-05",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 512,
+    "studentId": 276,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-12-27",
+    "to": "2027-01-06",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 513,
+    "studentId": 351,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-11-29",
+    "to": "2026-12-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 514,
+    "studentId": 45,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-10-19",
+    "to": "2026-10-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 515,
+    "studentId": 152,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-11-14",
+    "to": "2026-11-24",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 516,
+    "studentId": 106,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-09-18",
+    "to": "2026-09-22",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 517,
+    "studentId": 490,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-12-08",
+    "to": "2026-12-10",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 518,
+    "studentId": 337,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-12-22",
+    "to": "2026-12-28",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 519,
+    "studentId": 375,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-12-19",
+    "to": "2026-12-23",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 520,
+    "studentId": 407,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-11-17",
+    "to": "2026-11-22",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 521,
+    "studentId": 351,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-11-04",
+    "to": "2026-11-10",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 522,
+    "studentId": 186,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-12-26",
+    "to": "2027-01-02",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 523,
+    "studentId": 132,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-09-08",
+    "to": "2026-09-18",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 524,
+    "studentId": 327,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-09-14",
+    "to": "2026-09-18",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 525,
+    "studentId": 313,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-08-16",
+    "to": "2026-08-25",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 526,
+    "studentId": 167,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-09-13",
+    "to": "2026-09-16",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 527,
+    "studentId": 370,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-12-18",
+    "to": "2026-12-27",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 528,
+    "studentId": 328,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-08-22",
+    "to": "2026-08-30",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 529,
+    "studentId": 162,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-12-17",
+    "to": "2026-12-18",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 530,
+    "studentId": 128,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-04",
+    "to": "2026-12-10",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 531,
+    "studentId": 181,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-11-10",
+    "to": "2026-11-15",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 532,
+    "studentId": 388,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-11-15",
+    "to": "2026-11-16",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 533,
+    "studentId": 175,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-11-24",
+    "to": "2026-11-25",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 534,
+    "studentId": 143,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-10-09",
+    "to": "2026-10-11",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 535,
+    "studentId": 456,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-04",
+    "to": "2026-12-08",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 536,
+    "studentId": 389,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-10-09",
+    "to": "2026-10-14",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 537,
+    "studentId": 224,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-11-26",
+    "to": "2026-12-01",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 538,
+    "studentId": 315,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-11-28",
+    "to": "2026-11-29",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 539,
+    "studentId": 255,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-08-30",
+    "to": "2026-09-05",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 540,
+    "studentId": 29,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-12-22",
+    "to": "2026-12-23",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 541,
+    "studentId": 323,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-08-07",
+    "to": "2026-08-09",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 542,
+    "studentId": 442,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-11-06",
+    "to": "2026-11-10",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 543,
+    "studentId": 194,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-12-04",
+    "to": "2026-12-05",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 544,
+    "studentId": 125,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-08-30",
+    "to": "2026-09-03",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 545,
+    "studentId": 267,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-11-04",
+    "to": "2026-11-11",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 546,
+    "studentId": 83,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-08-19",
+    "to": "2026-08-29",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 547,
+    "studentId": 356,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-09-21",
+    "to": "2026-09-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 548,
+    "studentId": 452,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-19",
+    "to": "2026-10-22",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 549,
+    "studentId": 474,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-12-07",
+    "to": "2026-12-16",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 550,
+    "studentId": 219,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-09-30",
+    "to": "2026-10-06",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 551,
+    "studentId": 410,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-09-09",
+    "to": "2026-09-16",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 552,
+    "studentId": 245,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-09-16",
+    "to": "2026-09-25",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 553,
+    "studentId": 376,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-09-03",
+    "to": "2026-09-04",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 554,
+    "studentId": 154,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-09-10",
+    "to": "2026-09-12",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 555,
+    "studentId": 43,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-10-17",
+    "to": "2026-10-20",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 556,
+    "studentId": 193,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-11-25",
+    "to": "2026-11-28",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 557,
+    "studentId": 488,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-11-16",
+    "to": "2026-11-22",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 558,
+    "studentId": 295,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-12-28",
+    "to": "2027-01-07",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 559,
+    "studentId": 68,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-12-11",
+    "to": "2026-12-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 560,
+    "studentId": 419,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-09-28",
+    "to": "2026-10-06",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 561,
+    "studentId": 426,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-12-24",
+    "to": "2026-12-25",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 562,
+    "studentId": 453,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-10-21",
+    "to": "2026-10-24",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 563,
+    "studentId": 149,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-10-24",
+    "to": "2026-10-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 564,
+    "studentId": 416,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-10-27",
+    "to": "2026-11-02",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 565,
+    "studentId": 393,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-12-24",
+    "to": "2026-12-30",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 566,
+    "studentId": 364,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-12-07",
+    "to": "2026-12-11",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 567,
+    "studentId": 467,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-10-06",
+    "to": "2026-10-11",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 568,
+    "studentId": 395,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-09-12",
+    "to": "2026-09-16",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 569,
+    "studentId": 67,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-10-30",
+    "to": "2026-11-05",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 570,
+    "studentId": 22,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-11-05",
+    "to": "2026-11-09",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 571,
+    "studentId": 130,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-09-18",
+    "to": "2026-09-25",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 572,
+    "studentId": 459,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-08-21",
+    "to": "2026-08-24",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 573,
+    "studentId": 169,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-08-07",
+    "to": "2026-08-08",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 574,
+    "studentId": 343,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-09-06",
+    "to": "2026-09-07",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 575,
+    "studentId": 243,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-09-07",
+    "to": "2026-09-14",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 576,
+    "studentId": 353,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-08-10",
+    "to": "2026-08-15",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 577,
+    "studentId": 394,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-12-17",
+    "to": "2026-12-25",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 578,
+    "studentId": 6,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-09-16",
+    "to": "2026-09-26",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 579,
+    "studentId": 499,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-09-20",
+    "to": "2026-09-21",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 580,
+    "studentId": 237,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-12-30",
+    "to": "2027-01-08",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 581,
+    "studentId": 62,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-10-10",
+    "to": "2026-10-17",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 582,
+    "studentId": 429,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-11-11",
+    "to": "2026-11-13",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 583,
+    "studentId": 27,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-08-31",
+    "to": "2026-09-05",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 584,
+    "studentId": 155,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-12-17",
+    "to": "2026-12-18",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 585,
+    "studentId": 129,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-11-27",
+    "to": "2026-11-28",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 586,
+    "studentId": 96,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-10-12",
+    "to": "2026-10-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 587,
+    "studentId": 379,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-11-13",
+    "to": "2026-11-14",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 588,
+    "studentId": 215,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-10-03",
+    "to": "2026-10-09",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 589,
+    "studentId": 250,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-08-11",
+    "to": "2026-08-13",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 590,
+    "studentId": 238,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-09",
+    "to": "2026-11-15",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 591,
+    "studentId": 249,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-08-25",
+    "to": "2026-08-31",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 592,
+    "studentId": 373,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-17",
+    "to": "2026-12-18",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 593,
+    "studentId": 47,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-11-06",
+    "to": "2026-11-07",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 594,
+    "studentId": 212,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-08-01",
+    "to": "2026-08-03",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 595,
+    "studentId": 176,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-10-04",
+    "to": "2026-10-13",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 596,
+    "studentId": 102,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-09-12",
+    "to": "2026-09-19",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 597,
+    "studentId": 219,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-10-02",
+    "to": "2026-10-05",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 598,
+    "studentId": 219,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-18",
+    "to": "2026-10-26",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 599,
+    "studentId": 204,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-12-05",
+    "to": "2026-12-14",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 600,
+    "studentId": 310,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-09-21",
+    "to": "2026-09-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 601,
+    "studentId": 153,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-09-02",
+    "to": "2026-09-10",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 602,
+    "studentId": 248,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-12-23",
+    "to": "2026-12-24",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 603,
+    "studentId": 40,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-10-06",
+    "to": "2026-10-13",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 604,
+    "studentId": 314,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-15",
+    "to": "2026-11-17",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 605,
+    "studentId": 264,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-12-26",
+    "to": "2027-01-02",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 606,
+    "studentId": 393,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-08-25",
+    "to": "2026-08-26",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 607,
+    "studentId": 440,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-11-28",
+    "to": "2026-11-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 608,
+    "studentId": 119,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-08-22",
+    "to": "2026-08-28",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 609,
+    "studentId": 127,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-10-31",
+    "to": "2026-11-07",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 610,
+    "studentId": 6,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-09-29",
+    "to": "2026-10-07",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 611,
+    "studentId": 120,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-12-27",
+    "to": "2026-12-30",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 612,
+    "studentId": 263,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-11-15",
+    "to": "2026-11-25",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 613,
+    "studentId": 310,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-11-13",
+    "to": "2026-11-20",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 614,
+    "studentId": 261,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-09-04",
+    "to": "2026-09-10",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 615,
+    "studentId": 357,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-10-25",
+    "to": "2026-11-02",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 616,
+    "studentId": 303,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-12-30",
+    "to": "2026-12-31",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 617,
+    "studentId": 436,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-08-10",
+    "to": "2026-08-11",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 618,
+    "studentId": 6,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-11-21",
+    "to": "2026-11-23",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 619,
+    "studentId": 33,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-11-03",
+    "to": "2026-11-07",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 620,
+    "studentId": 479,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-10-09",
+    "to": "2026-10-12",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 621,
+    "studentId": 144,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-12-10",
+    "to": "2026-12-16",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 622,
+    "studentId": 293,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-12-22",
+    "to": "2026-12-28",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 623,
+    "studentId": 58,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-08-19",
+    "to": "2026-08-21",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 624,
+    "studentId": 471,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-12-29",
+    "to": "2027-01-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 625,
+    "studentId": 228,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-08-08",
+    "to": "2026-08-16",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 626,
+    "studentId": 285,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-10-02",
+    "to": "2026-10-06",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 627,
+    "studentId": 314,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-08-24",
+    "to": "2026-09-02",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 628,
+    "studentId": 151,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-08-10",
+    "to": "2026-08-13",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 629,
+    "studentId": 469,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-09-16",
+    "to": "2026-09-18",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 630,
+    "studentId": 143,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-10-17",
+    "to": "2026-10-18",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 631,
+    "studentId": 224,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-09-15",
+    "to": "2026-09-25",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 632,
+    "studentId": 465,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-09-17",
+    "to": "2026-09-21",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 633,
+    "studentId": 213,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-10-11",
+    "to": "2026-10-17",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 634,
+    "studentId": 248,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-12-01",
+    "to": "2026-12-03",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 635,
+    "studentId": 340,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-12-11",
+    "to": "2026-12-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 636,
+    "studentId": 419,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-11-18",
+    "to": "2026-11-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 637,
+    "studentId": 408,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-08-04",
+    "to": "2026-08-10",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 638,
+    "studentId": 4,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-12-10",
+    "to": "2026-12-16",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 639,
+    "studentId": 145,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-09-02",
+    "to": "2026-09-03",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 640,
+    "studentId": 411,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-11-15",
+    "to": "2026-11-23",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 641,
+    "studentId": 304,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-08-27",
+    "to": "2026-08-28",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 642,
+    "studentId": 147,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-10-02",
+    "to": "2026-10-08",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 643,
+    "studentId": 119,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-11-16",
+    "to": "2026-11-25",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 644,
+    "studentId": 131,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-11-01",
+    "to": "2026-11-03",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 645,
+    "studentId": 317,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-11-12",
+    "to": "2026-11-22",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 646,
+    "studentId": 48,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-12-16",
+    "to": "2026-12-25",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 647,
+    "studentId": 379,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-09-15",
+    "to": "2026-09-23",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 648,
+    "studentId": 179,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-12-08",
+    "to": "2026-12-15",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 649,
+    "studentId": 354,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-09-08",
+    "to": "2026-09-18",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 650,
+    "studentId": 209,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-10-08",
+    "to": "2026-10-10",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 651,
+    "studentId": 229,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-08-17",
+    "to": "2026-08-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 652,
+    "studentId": 326,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-10-06",
+    "to": "2026-10-07",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 653,
+    "studentId": 82,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-11-21",
+    "to": "2026-11-29",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 654,
+    "studentId": 17,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-11-19",
+    "to": "2026-11-22",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 655,
+    "studentId": 121,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-11-13",
+    "to": "2026-11-14",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 656,
+    "studentId": 304,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-09-16",
+    "to": "2026-09-20",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 657,
+    "studentId": 119,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-12-05",
+    "to": "2026-12-09",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 658,
+    "studentId": 131,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-08-02",
+    "to": "2026-08-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 659,
+    "studentId": 463,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-10-15",
+    "to": "2026-10-25",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 660,
+    "studentId": 41,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-12-22",
+    "to": "2026-12-24",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 661,
+    "studentId": 441,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-08-29",
+    "to": "2026-08-31",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 662,
+    "studentId": 48,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-11-28",
+    "to": "2026-11-29",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 663,
+    "studentId": 499,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-08-20",
+    "to": "2026-08-26",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 664,
+    "studentId": 241,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-09-07",
+    "to": "2026-09-08",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 665,
+    "studentId": 152,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-09-24",
+    "to": "2026-09-27",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 666,
+    "studentId": 188,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-10-17",
+    "to": "2026-10-27",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 667,
+    "studentId": 326,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-08-19",
+    "to": "2026-08-23",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 668,
+    "studentId": 275,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-12-20",
+    "to": "2026-12-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 669,
+    "studentId": 359,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-09-29",
+    "to": "2026-10-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 670,
+    "studentId": 281,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-08-14",
+    "to": "2026-08-22",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 671,
+    "studentId": 290,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-12-26",
+    "to": "2027-01-01",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 672,
+    "studentId": 457,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-10-15",
+    "to": "2026-10-17",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 673,
+    "studentId": 96,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-11-05",
+    "to": "2026-11-11",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 674,
+    "studentId": 159,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-11-08",
+    "to": "2026-11-09",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 675,
+    "studentId": 373,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-10-23",
+    "to": "2026-10-29",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 676,
+    "studentId": 395,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-09-01",
+    "to": "2026-09-04",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 677,
+    "studentId": 208,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-09-11",
+    "to": "2026-09-19",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 678,
+    "studentId": 171,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-11-01",
+    "to": "2026-11-10",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 679,
+    "studentId": 46,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-09-14",
+    "to": "2026-09-24",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 680,
+    "studentId": 354,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-11-22",
+    "to": "2026-11-26",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 681,
+    "studentId": 246,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-08-15",
+    "to": "2026-08-18",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 682,
+    "studentId": 324,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-12-24",
+    "to": "2026-12-28",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 683,
+    "studentId": 22,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-09-20",
+    "to": "2026-09-22",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 684,
+    "studentId": 394,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-12-01",
+    "to": "2026-12-04",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 685,
+    "studentId": 145,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-09-20",
+    "to": "2026-09-25",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 686,
+    "studentId": 369,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-10-05",
+    "to": "2026-10-10",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 687,
+    "studentId": 446,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-10-16",
+    "to": "2026-10-25",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 688,
+    "studentId": 477,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-12-03",
+    "to": "2026-12-11",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 689,
+    "studentId": 149,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-08-16",
+    "to": "2026-08-24",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 690,
+    "studentId": 285,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-08-19",
+    "to": "2026-08-21",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 691,
+    "studentId": 365,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-12-23",
+    "to": "2027-01-01",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 692,
+    "studentId": 498,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-10-23",
+    "to": "2026-11-01",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 693,
+    "studentId": 331,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-12-29",
+    "to": "2027-01-05",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 694,
+    "studentId": 241,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-02",
+    "to": "2026-11-10",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 695,
+    "studentId": 171,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-09-05",
+    "to": "2026-09-07",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 696,
+    "studentId": 409,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-11-24",
+    "to": "2026-11-28",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 697,
+    "studentId": 316,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-08-21",
+    "to": "2026-08-25",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 698,
+    "studentId": 386,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-09-24",
+    "to": "2026-10-04",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 699,
+    "studentId": 49,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-11-15",
+    "to": "2026-11-21",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 700,
+    "studentId": 356,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-12-26",
+    "to": "2027-01-05",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 701,
+    "studentId": 230,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-17",
+    "to": "2026-10-27",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 702,
+    "studentId": 382,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-10-01",
+    "to": "2026-10-04",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 703,
+    "studentId": 299,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-09-05",
+    "to": "2026-09-12",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 704,
+    "studentId": 309,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-10-16",
+    "to": "2026-10-23",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 705,
+    "studentId": 498,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-11-13",
+    "to": "2026-11-14",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 706,
+    "studentId": 362,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-08-09",
+    "to": "2026-08-15",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 707,
+    "studentId": 186,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-08-30",
+    "to": "2026-09-06",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 708,
+    "studentId": 436,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-10-23",
+    "to": "2026-10-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 709,
+    "studentId": 247,
+    "hostelId": 3,
+    "reason": "Family function",
+    "from": "2026-09-15",
+    "to": "2026-09-22",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 710,
+    "studentId": 365,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-12-05",
+    "to": "2026-12-15",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 711,
+    "studentId": 146,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-12-06",
+    "to": "2026-12-12",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 712,
+    "studentId": 271,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-08-30",
+    "to": "2026-09-06",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 713,
+    "studentId": 248,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-12-21",
+    "to": "2026-12-24",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 714,
+    "studentId": 291,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-09-08",
+    "to": "2026-09-10",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 715,
+    "studentId": 275,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-20",
+    "to": "2026-11-25",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 716,
+    "studentId": 499,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-08-10",
+    "to": "2026-08-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 717,
+    "studentId": 77,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-10-24",
+    "to": "2026-10-28",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 718,
+    "studentId": 265,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-09-22",
+    "to": "2026-09-25",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 719,
+    "studentId": 378,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-10-09",
+    "to": "2026-10-13",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 720,
+    "studentId": 423,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-10-23",
+    "to": "2026-10-31",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 721,
+    "studentId": 204,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-11-11",
+    "to": "2026-11-14",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 722,
+    "studentId": 372,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-10-20",
+    "to": "2026-10-29",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 723,
+    "studentId": 270,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-08-11",
+    "to": "2026-08-12",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 724,
+    "studentId": 381,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-10-24",
+    "to": "2026-10-31",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 725,
+    "studentId": 150,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-09-02",
+    "to": "2026-09-10",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 726,
+    "studentId": 307,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-11-07",
+    "to": "2026-11-17",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 727,
+    "studentId": 498,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-08-26",
+    "to": "2026-09-03",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 728,
+    "studentId": 336,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-08-13",
+    "to": "2026-08-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 729,
+    "studentId": 83,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-10-23",
+    "to": "2026-10-27",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 730,
+    "studentId": 22,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-07",
+    "to": "2026-12-08",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 731,
+    "studentId": 370,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-19",
+    "to": "2026-10-22",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 732,
+    "studentId": 144,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-11-22",
+    "to": "2026-11-23",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 733,
+    "studentId": 377,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-12-05",
+    "to": "2026-12-14",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 734,
+    "studentId": 327,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-12-05",
+    "to": "2026-12-07",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 735,
+    "studentId": 249,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-11-04",
+    "to": "2026-11-05",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 736,
+    "studentId": 449,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-12-07",
+    "to": "2026-12-15",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 737,
+    "studentId": 457,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-10-20",
+    "to": "2026-10-28",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 738,
+    "studentId": 296,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-08-15",
+    "to": "2026-08-21",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 739,
+    "studentId": 411,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-09-14",
+    "to": "2026-09-24",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 740,
+    "studentId": 33,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-12-09",
+    "to": "2026-12-17",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 741,
+    "studentId": 155,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-12-20",
+    "to": "2026-12-24",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 742,
+    "studentId": 290,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-12-15",
+    "to": "2026-12-19",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 743,
+    "studentId": 123,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-11-20",
+    "to": "2026-11-28",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 744,
+    "studentId": 490,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-08-03",
+    "to": "2026-08-07",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 745,
+    "studentId": 301,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-08-03",
+    "to": "2026-08-13",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 746,
+    "studentId": 461,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-08-19",
+    "to": "2026-08-25",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 747,
+    "studentId": 269,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-11-29",
+    "to": "2026-12-02",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 748,
+    "studentId": 250,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-10-13",
+    "to": "2026-10-20",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 749,
+    "studentId": 23,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-08-25",
+    "to": "2026-09-02",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 750,
+    "studentId": 16,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-09-15",
+    "to": "2026-09-18",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 751,
+    "studentId": 317,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-10-24",
+    "to": "2026-10-29",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 752,
+    "studentId": 68,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-12-18",
+    "to": "2026-12-27",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 753,
+    "studentId": 87,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-10-13",
+    "to": "2026-10-17",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 754,
+    "studentId": 169,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-09-19",
+    "to": "2026-09-22",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 755,
+    "studentId": 244,
+    "hostelId": 1,
+    "reason": "Festival",
+    "from": "2026-10-22",
+    "to": "2026-10-31",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 756,
+    "studentId": 143,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-09-17",
+    "to": "2026-09-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 757,
+    "studentId": 179,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-10-12",
+    "to": "2026-10-13",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 758,
+    "studentId": 330,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-11-15",
+    "to": "2026-11-21",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 759,
+    "studentId": 247,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-10-15",
+    "to": "2026-10-19",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 760,
+    "studentId": 456,
+    "hostelId": 2,
+    "reason": "Festival",
+    "from": "2026-12-16",
+    "to": "2026-12-17",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 761,
+    "studentId": 353,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-12-11",
+    "to": "2026-12-15",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 762,
+    "studentId": 496,
+    "hostelId": 1,
+    "reason": "Internship interview",
+    "from": "2026-12-12",
+    "to": "2026-12-20",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 763,
+    "studentId": 137,
+    "hostelId": 3,
+    "reason": "Festival",
+    "from": "2026-08-16",
+    "to": "2026-08-25",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 764,
+    "studentId": 46,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-11-12",
+    "to": "2026-11-13",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 765,
+    "studentId": 144,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-08-21",
+    "to": "2026-08-28",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 766,
+    "studentId": 118,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-11-09",
+    "to": "2026-11-17",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 767,
+    "studentId": 480,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-11-18",
+    "to": "2026-11-25",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 768,
+    "studentId": 313,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-11-25",
+    "to": "2026-12-01",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 769,
+    "studentId": 83,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-09-09",
+    "to": "2026-09-19",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 770,
+    "studentId": 466,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-08-03",
+    "to": "2026-08-07",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 771,
+    "studentId": 266,
+    "hostelId": 4,
+    "reason": "Festival",
+    "from": "2026-11-19",
+    "to": "2026-11-24",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 772,
+    "studentId": 429,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-08-04",
+    "to": "2026-08-05",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 773,
+    "studentId": 230,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-11-07",
+    "to": "2026-11-17",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 774,
+    "studentId": 132,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-10-23",
+    "to": "2026-10-29",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 775,
+    "studentId": 54,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-09-18",
+    "to": "2026-09-21",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 776,
+    "studentId": 236,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-08-04",
+    "to": "2026-08-07",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 777,
+    "studentId": 282,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-10-08",
+    "to": "2026-10-10",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 778,
+    "studentId": 243,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-08-14",
+    "to": "2026-08-22",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 779,
+    "studentId": 118,
+    "hostelId": 3,
+    "reason": "Internship interview",
+    "from": "2026-12-14",
+    "to": "2026-12-24",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 780,
+    "studentId": 236,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-11-02",
+    "to": "2026-11-03",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 781,
+    "studentId": 76,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-11-21",
+    "to": "2026-11-23",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 782,
+    "studentId": 466,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-11-10",
+    "to": "2026-11-18",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 783,
+    "studentId": 362,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-11-19",
+    "to": "2026-11-29",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 784,
+    "studentId": 101,
+    "hostelId": 3,
+    "reason": "Home visit",
+    "from": "2026-11-21",
+    "to": "2026-11-28",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 785,
+    "studentId": 358,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-09-09",
+    "to": "2026-09-19",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 786,
+    "studentId": 176,
+    "hostelId": 2,
+    "reason": "Medical",
+    "from": "2026-08-28",
+    "to": "2026-09-07",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 787,
+    "studentId": 429,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-09-17",
+    "to": "2026-09-19",
+    "parentApproved": false,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 788,
+    "studentId": 123,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-12-04",
+    "to": "2026-12-05",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 789,
+    "studentId": 381,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-12-05",
+    "to": "2026-12-08",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 790,
+    "studentId": 98,
+    "hostelId": 4,
+    "reason": "Internship interview",
+    "from": "2026-12-13",
+    "to": "2026-12-20",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 791,
+    "studentId": 152,
+    "hostelId": 1,
+    "reason": "Family function",
+    "from": "2026-11-10",
+    "to": "2026-11-14",
+    "parentApproved": false,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 792,
+    "studentId": 193,
+    "hostelId": 2,
+    "reason": "Family function",
+    "from": "2026-08-10",
+    "to": "2026-08-19",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 793,
+    "studentId": 479,
+    "hostelId": 4,
+    "reason": "Medical",
+    "from": "2026-08-26",
+    "to": "2026-08-30",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 794,
+    "studentId": 117,
+    "hostelId": 1,
+    "reason": "Medical",
+    "from": "2026-10-31",
+    "to": "2026-11-05",
+    "parentApproved": false,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 795,
+    "studentId": 86,
+    "hostelId": 3,
+    "reason": "Medical",
+    "from": "2026-08-31",
+    "to": "2026-09-02",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 796,
+    "studentId": 220,
+    "hostelId": 2,
+    "reason": "Internship interview",
+    "from": "2026-08-19",
+    "to": "2026-08-28",
+    "parentApproved": true,
+    "wardenStatus": "pending"
+  },
+  {
+    "id": 797,
+    "studentId": 400,
+    "hostelId": 4,
+    "reason": "Home visit",
+    "from": "2026-08-05",
+    "to": "2026-08-15",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 798,
+    "studentId": 68,
+    "hostelId": 2,
+    "reason": "Home visit",
+    "from": "2026-08-31",
+    "to": "2026-09-02",
+    "parentApproved": true,
+    "wardenStatus": "approved"
+  },
+  {
+    "id": 799,
+    "studentId": 495,
+    "hostelId": 4,
+    "reason": "Family function",
+    "from": "2026-10-27",
+    "to": "2026-10-28",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  },
+  {
+    "id": 800,
+    "studentId": 179,
+    "hostelId": 1,
+    "reason": "Home visit",
+    "from": "2026-10-31",
+    "to": "2026-11-09",
+    "parentApproved": true,
+    "wardenStatus": "rejected"
+  }
+]

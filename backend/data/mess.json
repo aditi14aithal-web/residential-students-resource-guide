@@ -1,0 +1,44 @@
+{
+  "Monday": {
+    "breakfast": "Dosa & Chutney",
+    "lunch": "Rice, Rasam, Poriyal",
+    "snacks": "Banana Bajji",
+    "dinner": "Chapati, Paneer Curry"
+  },
+  "Tuesday": {
+    "breakfast": "Bread & Omelette",
+    "lunch": "Veg Pulao, Raita",
+    "snacks": "Samosa",
+    "dinner": "Parotta, Kurma"
+  },
+  "Wednesday": {
+    "breakfast": "Bread & Omelette",
+    "lunch": "Rice, Sambar, Curd",
+    "snacks": "Banana Bajji",
+    "dinner": "Rice, Dal Fry"
+  },
+  "Thursday": {
+    "breakfast": "Bread & Omelette",
+    "lunch": "Chapati, Dal, Sabzi",
+    "snacks": "Banana Bajji",
+    "dinner": "Rice, Dal Fry"
+  },
+  "Friday": {
+    "breakfast": "Upma",
+    "lunch": "Chapati, Dal, Sabzi",
+    "snacks": "Sprouts",
+    "dinner": "Chapati, Paneer Curry"
+  },
+  "Saturday": {
+    "breakfast": "Dosa & Chutney",
+    "lunch": "Chapati, Dal, Sabzi",
+    "snacks": "Banana Bajji",
+    "dinner": "Rice, Dal Fry"
+  },
+  "Sunday": {
+    "breakfast": "Bread & Omelette",
+    "lunch": "Rice, Rasam, Poriyal",
+    "snacks": "Tea & Biscuits",
+    "dinner": "Fried Rice, Manchurian"
+  }
+}
